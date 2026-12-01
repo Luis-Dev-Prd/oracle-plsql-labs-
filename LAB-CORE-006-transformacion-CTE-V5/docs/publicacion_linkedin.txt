@@ -1,0 +1,36 @@
+Oracle SQL | De la póliza al recibo: transformación de datos mediante CTE
+
+Una consulta SQL compleja puede ser técnicamente correcta, pero ¿podemos explicar cómo cada bloque responde a una necesidad del negocio?
+
+En este nuevo laboratorio utilizamos seis CTE (Common Table Expressions) para construir la base de un proceso de emisión de recibos.
+
+El recorrido comprende:
+
+🔹 Selección y priorización de oficinas habilitadas.
+🔹 Identificación de pólizas elegibles y sus vínculos.
+🔹 Conciliación de documentos y transacciones.
+🔹 Cálculo de comisiones comerciales y de coordinación.
+🔹 Integración de resultados intermedios.
+🔹 Numeración de recibos y determinación de parcialidades.
+
+Para facilitar su comprensión, desarrollé una representación visual que permite seguir simultáneamente tres dimensiones:
+
+▪️ Código Oracle SQL.
+▪️ Transformación y resultados parciales.
+▪️ Reglas de negocio y controles técnicos.
+
+Resultados del escenario validado en Oracle con datos ficticios:
+
+✅ 16 transacciones procesadas.
+✅ 4 recibos candidatos a emisión.
+✅ 46.400 ARS de importe total.
+✅ 230 ARS en comisiones.
+✅ Cero duplicados según la granularidad definida.
+
+El objetivo no es solamente obtener un resultado, sino comprender cómo se construye, qué reglas lo sustentan y cómo podemos validar su consistencia.
+
+El valor del desarrollo técnico-funcional está en transformar las reglas del negocio en soluciones verificables.
+
+LAB-CORE-006 | Oracle SQL — Transformación e integración de datos.
+
+#Oracle #SQL #CTE #DataEngineering #AnalisisFuncional #DataQuality #DesarrolloDeSoftware
